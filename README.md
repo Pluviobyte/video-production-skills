@@ -8,8 +8,15 @@
 
 ## ❤️ 赞助商
 
-<p align="center"><a href="https://www.runninghub.ai/call-api?source=github"><img src="assets/images/sponsors/runninghub-banner.png" alt="RunningHub API" width="100%"></a></p>
-<p align="center"><a href="https://www.runninghub.ai/call-api?source=github"><img src="assets/images/sponsors/runninghub-card.png" alt="RunningHub API 介绍" width="100%"></a></p>
+<table>
+<tr>
+<td width="180" align="center"><a href="https://www.runninghub.ai/call-api?source=github"><img src="assets/images/sponsors/runninghub-logo.png" alt="RunningHub" width="150"></a></td>
+<td>
+<p>RunningHub 是一站式 AI 模型 API 平台，单一接口直连 400+ 主流模型（Seedance、Kling、MiniMax、Nano Banana、Veo 等，支持国际版权限），覆盖 LLM、多模态、工作流 API 和 AI 应用。Seedance 满血版 API 接入价格极低，在线工具低至 0.21 元/秒，节省 60%–80% 成本；高并发稳定，随用随充，不捆绑不排队。另有无限画布、ComfyUI、Agent 等在线工具，从剧本到成片全链路制作。折扣与免费测试联系 zhenyuedong@haima.me。</p>
+<p><strong><a href="https://www.runninghub.ai/call-api?source=github">点此链接免费测试 API！</a></strong></p>
+</td>
+</tr>
+</table>
 
 ## 长期目标：从复刻到组件库
 
